@@ -1,0 +1,20 @@
+name: RoleSelector
+version: 1.0
+main: com.enzo.roles.RolePlugin
+api-version: 1.20
+commands:
+  roles:
+    description: "Abrir painel de seleção de roles"
+    usage: /<command>
+    permission: roles.open
+  role:
+    description: "Comandos administrativos para gerenciar roles (give/remove/list/info)"
+    usage: /role <give|remove|list|info>
+    permission: roles.admin
+permissions:
+  roles.open:
+    description: "Permite abrir o painel de seleção"
+    default: true
+  roles.admin:
+    description: "Permite usar comandos administrativos de roles"
+    default: op
